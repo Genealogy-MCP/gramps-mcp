@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Upgraded `filelock` from 4.2.6 to 4.6.2 and `soupsieve` from 2.10 to 4.1.5 in `uv.lock`; both old versions had published advisories with a fixed release. soupsieve 4 needs Python 3.11.5, so `requires-python` is now `>=3.11.5`. Python 3.11.0 to 3.11.4 is no longer supported (#148)
+
 ## [3.15.27] - 2026-11-06
 
 ### Fixed
