@@ -22,7 +22,8 @@ dependency_scanning:
 # The shared docker-build job pushes whatever builds. This MR gate imports the
 # server inside the image and reaches /health from a second container, so a
 # broken runtime or a loopback-only bind cannot merge (#115, #118). The release
-# job rebuilds without this check until ci-templates#2 lands.
+# job rebuilds without this check; adopting DOCKER_SMOKE_CMD from ci#2 closes
+# that gap (#150).
 docker-smoke:
   stage: test
   # docker:latest, same digest as the shared docker-build job
@@ -42,7 +43,7 @@ docker-smoke:
 
 .test-base:
   stage: test
-  # MR-only: the shared ci-templates workflow:rules permits MR + default-branch
+  # MR-only: the shared ci workflow:rules permits MR + default-branch
   # pipelines; these Docker-integration jobs must not run on default-branch
   # (release) pipelines. Replaces the removed .only-mr template anchor.
   rules:
