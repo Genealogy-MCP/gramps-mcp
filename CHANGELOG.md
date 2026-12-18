@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.15.29] - 2026-12-18
+
+### Changed
+
+- CI comments name the renamed `genealogy-mcp/ci` project, and the release smoke-test gap points at #150
+
 ## [3.15.28] - 2026-12-18
 
 ### Security
