@@ -1,6 +1,6 @@
 # Gramps MCP - AI-Powered Genealogy Research & Management
 
-[![License](https://img.shields.io/badge/License-AGPL--3.0-blue)](./LICENSE) [![Python](https://img.shields.io/badge/Python-3.11+-brightgreen)](https://python.org) [![MCP](https://img.shields.io/badge/MCP-1.2.0+-orange)](https://modelcontextprotocol.io) [![pipeline status](https://gitlab.com/genealogy-mcp/gramps-mcp/badges/main/pipeline.svg)](https://gitlab.com/genealogy-mcp/gramps-mcp/-/pipelines)
+[![License](https://img.shields.io/badge/License-AGPL--3.0-blue)](./LICENSE) [![Python](https://img.shields.io/badge/Python-3.11.5+-brightgreen)](https://python.org) [![MCP](https://img.shields.io/badge/MCP-1.2.0+-orange)](https://modelcontextprotocol.io) [![pipeline status](https://gitlab.com/genealogy-mcp/gramps-mcp/badges/main/pipeline.svg)](https://gitlab.com/genealogy-mcp/gramps-mcp/-/pipelines)
 
 **Note:** GitHub is a read-only mirror. Development happens on [GitLab](https://gitlab.com/genealogy-mcp/gramps-mcp).
 
@@ -229,7 +229,7 @@ For any other MCP client, use the HTTP transport endpoint:
 
 ### Prerequisites
 
-- Python 3.11+ and [uv](https://docs.astral.sh/uv/)
+- Python 3.11.5+ and [uv](https://docs.astral.sh/uv/)
 - Docker and Docker Compose (for integration tests)
 
 ### Setup
